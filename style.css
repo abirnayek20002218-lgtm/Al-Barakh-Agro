@@ -85,7 +85,10 @@ nav .brand .official-logo{height:76px!important;width:auto!important;max-height:
 .hero h1,.hero p,.hero .eyebrow{text-shadow:0 2px 14px rgba(0,0,0,.65)}
 
 /* Full-Width Dark Green Trust Strip (Agrowa Style) */
-.trust{background:#082D1B!important;color:#fff!important;border-radius:0!important;margin:0!important;padding:18px 24px!important;box-shadow:none!important;border-top:1px solid rgba(212,172,103,.25);border-bottom:1px solid rgba(212,172,103,.25)}
+.wrap:has(.trust){max-width:100%!important;width:100%!important;padding:0!important;margin:0!important}
+.trust{background:#082D1B!important;color:#fff!important;border-radius:0!important;margin:0!important;padding:18px 5vw!important;box-shadow:none!important;border-top:1px solid rgba(212,172,103,.25);border-bottom:1px solid rgba(212,172,103,.25)}
+.trust>div{background:transparent!important;border:none!important;box-shadow:none!important;border-right:1px solid rgba(255,255,255,.15)!important}
+.trust>div:last-child{border-right:none!important}
 .trust b{color:#fff!important;font-size:15px}
 .trust span{color:rgba(255,255,255,.78)!important}
 
