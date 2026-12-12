@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="bn" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Al Barakah Agro Farm | কৃষি ও প্রাণিসম্পদে সমন্বিত আধুনিক খামার</title>
+  <meta name="description" content="Al Barakah Agro Farm - কাজীপাড়া, ইসলামপুর, চাঁপাইনবাবগঞ্জ। নিরাপদ, স্বাস্থ্যকর, অর্গানিক ও কেমিকেল মুক্ত কৃষি ও প্রাণিসম্পদ পণ্য।" />
+  <link rel="icon" type="image/jpeg" href="assets/favicon.jpg" />
+
+  <!-- Google Fonts: Hind Siliguri (Bengali) & Plus Jakarta Sans (English) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              green: '#0E4B1F',
+              greenDark: '#093515',
+              greenLight: '#16652B',
+              orange: '#FF6B00',
+              orangeDark: '#E05A00',
+              cream: '#F9FAF7',
+            }
+          },
+          fontFamily: {
+            sans: ['"Hind Siliguri"', '"Plus Jakarta Sans"', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="bg-brand-cream text-gray-800 font-sans antialiased">
+
+  <!-- Top Announcement Bar -->
+  <div class="bg-brand-greenDark text-white text-xs sm:text-sm py-2 px-4">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-1">
+      <p class="flex items-center gap-2">
+        <span class="inline-block w-2 h-2 rounded-full bg-brand-orange animate-pulse"></span>
+        <span>১০০% নিরাপদ, স্বাস্থ্যকর ও কেমিকেল মুক্ত খামারজাত পণ্য</span>
+      </p>
+      <div class="flex items-center gap-4 text-white/90">
+        <a href="tel:01704778571" class="hover:text-brand-orange transition font-medium">📞 01704-778571</a>
+        <span class="hidden sm:inline">|</span>
+        <a href="mailto:albarakhagro@gmail.com" class="hidden sm:inline hover:text-brand-orange transition">✉️ albarakhagro@gmail.com</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Header -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-gray-100 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20 gap-4">
+        <!-- Logo -->
+        <a href="#home" class="flex items-center gap-3 shrink-0">
+          <img src="assets/logo.jpg" alt="Al Barakah Agro Farm" class="h-14 w-auto object-contain rounded-lg" />
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden md:flex items-center gap-7 font-semibold text-gray-700">
+          <a href="#home" class="hover:text-brand-green transition">হোম</a>
+          <a href="#categories" class="hover:text-brand-green transition">ক্যাটাগরি</a>
+          <a href="#products" class="hover:text-brand-green transition">পণ্যসমূহ</a>
+          <a href="#about" class="hover:text-brand-green transition">আমাদের সম্পর্কে</a>
+          <a href="#contact" class="hover:text-brand-green transition">যোগাযোগ</a>
+        </nav>
+
+        <!-- Search & Cart -->
+        <div class="flex items-center gap-3">
+          <div class="hidden lg:flex items-center bg-gray-100 rounded-full px-4 py-2 w-60 border border-transparent focus-within:border-brand-green focus-within:bg-white transition">
+            <input id="searchInput" type="text" placeholder="পণ্য খুঁজুন..." class="bg-transparent text-sm w-full outline-none" />
+            <span class="text-gray-400">🔍</span>
+          </div>
+
+          <button id="cartBtn" class="relative flex items-center gap-2 bg-brand-green hover:bg-brand-greenLight text-white px-4 py-2.5 rounded-full font-semibold text-sm transition shadow-md shadow-brand-green/20">
+            <span>🛒</span>
+            <span class="hidden sm:inline">কার্ট</span>
+            <span id="cartCount" class="bg-brand-orange text-white text-xs font-bold px-2 py-0.5 rounded-full">0</span>
+          </button>
+
+          <!-- Mobile Menu Button -->
+          <button id="mobileMenuBtn" class="md:hidden p-2 rounded-lg text-gray-700 hover:bg-gray-100">
+            ☰
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Nav -->
+      <div id="mobileMenu" class="hidden md:hidden pb-4 border-t border-gray-100 pt-3 space-y-2 font-semibold text-gray-700">
+        <a href="#home" class="block py-1.5 hover:text-brand-green">হোম</a>
+        <a href="#categories" class="block py-1.5 hover:text-brand-green">ক্যাটাগরি</a>
+        <a href="#products" class="block py-1.5 hover:text-brand-green">পণ্যসমূহ</a>
+        <a href="#about" class="block py-1.5 hover:text-brand-green">আমাদের সম্পর্কে</a>
+        <a href="#contact" class="block py-1.5 hover:text-brand-green">যোগাযোগ</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Slider Section -->
+  <section id="home" class="relative overflow-hidden bg-brand-greenDark">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12">
+      <div class="relative rounded-3xl overflow-hidden shadow-2xl border border-white/10 bg-white">
+        <!-- Slides -->
+        <div id="heroSlides" class="relative h-[260px] sm:h-[400px] lg:h-[460px] w-full">
+          <img src="assets/banner-farm.jpg" alt="Al Barakah Agro Farm" class="hero-slide absolute inset-0 w-full h-full object-cover transition-opacity duration-700 opacity-100" />
+          <img src="assets/banner-livestock.jpg" alt="Al Barakah Agro Farm Livestock" class="hero-slide absolute inset-0 w-full h-full object-cover transition-opacity duration-700 opacity-0" />
+        </div>
+
+        <!-- Slider Controls -->
+        <button id="prevSlide" class="absolute left-3 top-1/2 -translate-y-1/2 bg-black/40 hover:bg-brand-green text-white w-10 h-10 rounded-full flex items-center justify-center backdrop-blur-sm transition">❮</button>
+        <button id="nextSlide" class="absolute right-3 top-1/2 -translate-y-1/2 bg-black/40 hover:bg-brand-green text-white w-10 h-10 rounded-full flex items-center justify-center backdrop-blur-sm transition">❯</button>
+      </div>
+
+      <!-- Quick Action Bar under Hero -->
+      <div class="mt-6 flex flex-wrap items-center justify-between gap-4 bg-white/10 backdrop-blur-md border border-white/15 rounded-2xl p-4 sm:px-6 text-white">
+        <div>
+          <h1 class="text-lg sm:text-2xl font-bold">আল বারাকাহ এগ্রো ফার্ম — <span class="text-brand-orange">কৃষি ও প্রাণিসম্পদে সমন্বিত আধুনিক খামার</span></h1>
+          <p class="text-sm text-white/80">কাজীপাড়া, ইসলামপুর, চাঁপাইনবাবগঞ্জ থেকে সরাসরি আপনার ঘরে</p>
+        </div>
+        <div class="flex items-center gap-3">
+          <a href="#products" class="bg-brand-orange hover:bg-brand-orangeDark text-white px-6 py-2.5 rounded-full font-bold text-sm transition shadow-lg">পণ্য দেখুন</a>
+          <a href="https://wa.me/8801704778571" target="_blank" class="bg-white text-brand-green hover:bg-gray-100 px-5 py-2.5 rounded-full font-bold text-sm transition">হোয়াটসঅ্যাপ</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trust Badges -->
+  <section class="py-8 bg-white border-b border-gray-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-2 lg:grid-cols-4 gap-4">
+      <div class="flex items-center gap-3 p-4 rounded-2xl bg-brand-cream border border-gray-100">
+        <span class="text-3xl">🛡️</span>
+        <div>
+          <h3 class="font-bold text-brand-green">১০০% নিরাপদ</h3>
+          <p class="text-xs text-gray-500">সম্পূর্ণ স্বাস্থ্যসম্মত পরিবেশে উৎপাদিত</p>
+        </div>
+      </div>
+      <div class="flex items-center gap-3 p-4 rounded-2xl bg-brand-cream border border-gray-100">
+        <span class="text-3xl">🌿</span>
+        <div>
+          <h3 class="font-bold text-brand-green">স্বাস্থ্যকর ও অর্গানিক</h3>
+          <p class="text-xs text-gray-500">প্রাকৃতিক ও জৈব উপায়ে লালিত</p>
+        </div>
+      </div>
+      <div class="flex items-center gap-3 p-4 rounded-2xl bg-brand-cream border border-gray-100">
+        <span class="text-3xl">✅</span>
+        <div>
+          <h3 class="font-bold text-brand-green">কেমিকেল মুক্ত</h3>
+          <p class="text-xs text-gray-500">ক্ষতিকর ফরমালিন বা কেমিকেল নেই</p>
+        </div>
+      </div>
+      <div class="flex items-center gap-3 p-4 rounded-2xl bg-brand-cream border border-gray-100">
+        <span class="text-3xl">🚚</span>
+        <div>
+          <h3 class="font-bold text-brand-green">সরাসরি খামার থেকে</h3>
+          <p class="text-xs text-gray-500">চাঁপাইনবাবগঞ্জ থেকে দ্রুত ডেলিভারি</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Categories Section -->
+  <section id="categories" class="py-14 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex items-end justify-between mb-8">
+      <div>
+        <span class="text-brand-orange font-bold text-sm uppercase tracking-wider">আমাদের সেকশনসমূহ</span>
+        <h2 class="text-2xl sm:text-3xl font-bold text-brand-green mt-1">জনপ্রিয় ক্যাটাগরি</h2>
+      </div>
+    </div>
+
+    <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-4">
+      <button onclick="filterCategory('all')" class="cat-card group bg-white p-5 rounded-2xl border border-gray-100 shadow-sm hover:shadow-md hover:border-brand-green transition text-center">
+        <div class="text-4xl mb-3 group-hover:scale-110 transition">🌾</div>
+        <h3 class="font-bold text-sm text-gray-800">সব পণ্য</h3>
+      </button>
+      <button onclick="filterCategory('mango')" class="cat-card group bg-white p-5 rounded-2xl border border-gray-100 shadow-sm hover:shadow-md hover:border-brand-green transition text-center">
+        <div class="text-4xl mb-3 group-hover:scale-110 transition">🥭</div>
+        <h3 class="font-bold text-sm text-gray-800">তাজা আম ও ফল</h3>
+      </button>
+      <button onclick="filterCategory('livestock')" class="cat-card group bg-white p-5 rounded-2xl border border-gray-100 shadow-sm hover:shadow-md hover:border-brand-green transition text-center">
+        <div class="text-4xl mb-3 group-hover:scale-110 transition">🐄</div>
+        <h3 class="font-bold text-sm text-gray-800">গরু ও ছাগল</h3>
+      </button>
+      <button onclick="filterCategory('poultry')" class="cat-card group bg-white p-5 rounded-2xl border border-gray-100 shadow-sm hover:shadow-md hover:border-brand-green transition text-center">
+        <div class="text-4xl mb-3 group-hover:scale-110 transition">🐓</div>
+        <h3 class="font-bold text-sm text-gray-800">হাঁস-মুরগি</h3>
+      </button>
+      <button onclick="filterCategory('fish')" class="cat-card group bg-white p-5 rounded-2xl border border-gray-100 shadow-sm hover:shadow-md hover:border-brand-green transition text-center">
+        <div class="text-4xl mb-3 group-hover:scale-110 transition">🐟</div>
+        <h3 class="font-bold text-sm text-gray-800">তাজা মাছ</h3>
+      </button>
+      <button onclick="filterCategory('organic')" class="cat-card group bg-white p-5 rounded-2xl border border-gray-100 shadow-sm hover:shadow-md hover:border-brand-green transition text-center">
+        <div class="text-4xl mb-3 group-hover:scale-110 transition">🥬</div>
+        <h3 class="font-bold text-sm text-gray-800">অর্গানিক সবজি</h3>
+      </button>
+    </div>
+  </section>
+
+  <!-- Products Section -->
+  <section id="products" class="py-12 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
+        <div>
+          <span class="text-brand-orange font-bold text-sm uppercase tracking-wider">খামারজাত তাজা পণ্য</span>
+          <h2 class="text-2xl sm:text-3xl font-bold text-brand-green mt-1">আমাদের পণ্যসমূহ</h2>
+        </div>
+        <div id="filterTabs" class="flex flex-wrap gap-2">
+          <button onclick="filterCategory('all')" data-cat="all" class="filter-btn active px-4 py-1.5 rounded-full text-sm font-semibold bg-brand-green text-white">সব</button>
+          <button onclick="filterCategory('mango')" data-cat="mango" class="filter-btn px-4 py-1.5 rounded-full text-sm font-semibold bg-gray-100 text-gray-700 hover:bg-gray-200">আম ও ফল</button>
+          <button onclick="filterCategory('livestock')" data-cat="livestock" class="filter-btn px-4 py-1.5 rounded-full text-sm font-semibold bg-gray-100 text-gray-700 hover:bg-gray-200">প্রাণিসম্পদ</button>
+          <button onclick="filterCategory('poultry')" data-cat="poultry" class="filter-btn px-4 py-1.5 rounded-full text-sm font-semibold bg-gray-100 text-gray-700 hover:bg-gray-200">হাঁস-মুরগি</button>
+          <button onclick="filterCategory('fish')" data-cat="fish" class="filter-btn px-4 py-1.5 rounded-full text-sm font-semibold bg-gray-100 text-gray-700 hover:bg-gray-200">মাছ</button>
+          <button onclick="filterCategory('organic')" data-cat="organic" class="filter-btn px-4 py-1.5 rounded-full text-sm font-semibold bg-gray-100 text-gray-700 hover:bg-gray-200">সবজি</button>
+        </div>
+      </div>
+
+      <!-- Product Grid -->
+      <div id="productGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <!-- Products injected by app.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="py-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="bg-brand-green text-white rounded-3xl overflow-hidden shadow-xl grid md:grid-cols-2 items-center">
+      <div class="p-8 sm:p-12 space-y-5">
+        <span class="inline-block bg-brand-orange text-white text-xs font-bold px-3 py-1 rounded-full">আমাদের সম্পর্কে</span>
+        <h2 class="text-2xl sm:text-4xl font-bold leading-snug">কৃষি ও প্রাণিসম্পদে সমন্বিত আধুনিক খামার</h2>
+        <p class="text-white/85 leading-relaxed">
+          <strong>Al Barakah Agro Farm</strong> চাঁপাইনবাবগঞ্জের কাজীপাড়া, ইসলামপুরে অবস্থিত একটি আধুনিক ও সমন্বিত কৃষি খামার। আমরা সম্পূর্ণ কেমিকেল মুক্ত, নিরাপদ এবং স্বাস্থ্যকর উপায়ে আম, মৌসুমি ফল, গবাদিপশু, হাঁস-মুরগি, তাজা মাছ ও অর্গানিক সবজি উৎপাদন ও সরবরাহ করে থাকি।
+        </p>
+        <div class="grid grid-cols-3 gap-4 pt-2 border-t border-white/15">
+          <div>
+            <p class="text-2xl font-bold text-brand-orange">১০০%</p>
+            <p class="text-xs text-white/80">কেমিকেল মুক্ত</p>
+          </div>
+          <div>
+            <p class="text-2xl font-bold text-brand-orange">সরাসরি</p>
+            <p class="text-xs text-white/80">খামার থেকে ডেলিভারি</p>
+          </div>
+          <div>
+            <p class="text-2xl font-bold text-brand-orange">বিশ্বস্ত</p>
+            <p class="text-xs text-white/80">মান ও ওজনে সঠিক</p>
+          </div>
+        </div>
+      </div>
+      <div class="h-72 md:h-full">
+        <img src="assets/banner-farm.jpg" alt="Al Barakah Agro Farm" class="w-full h-full object-cover" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-14 bg-white border-t border-gray-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-10">
+        <span class="text-brand-orange font-bold text-sm uppercase tracking-wider">যোগাযোগ করুন</span>
+        <h2 class="text-2xl sm:text-3xl font-bold text-brand-green mt-1">সরাসরি কথা বলুন বা বার্তা পাঠান</h2>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="bg-brand-cream p-6 rounded-2xl border border-gray-100 text-center">
+          <div class="w-12 h-12 bg-brand-green/10 text-brand-green rounded-full flex items-center justify-center text-2xl mx-auto mb-3">📞</div>
+          <h3 class="font-bold text-gray-800">মোবাইল নাম্বার</h3>
+          <a href="tel:01704778571" class="text-brand-green font-bold text-lg mt-1 block hover:text-brand-orange">01704-778571</a>
+        </div>
+        <div class="bg-brand-cream p-6 rounded-2xl border border-gray-100 text-center">
+          <div class="w-12 h-12 bg-brand-green/10 text-brand-green rounded-full flex items-center justify-center text-2xl mx-auto mb-3">✉️</div>
+          <h3 class="font-bold text-gray-800">ইমেইল</h3>
+          <a href="mailto:albarakhagro@gmail.com" class="text-brand-green font-semibold mt-1 block hover:text-brand-orange">albarakhagro@gmail.com</a>
+        </div>
+        <div class="bg-brand-cream p-6 rounded-2xl border border-gray-100 text-center">
+          <div class="w-12 h-12 bg-brand-green/10 text-brand-green rounded-full flex items-center justify-center text-2xl mx-auto mb-3">📍</div>
+          <h3 class="font-bold text-gray-800">খামারের ঠিকানা</h3>
+          <p class="text-gray-600 mt-1">কাজীপাড়া, ইসলামপুর, চাঁপাইনবাবগঞ্জ</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-brand-greenDark text-white/85 pt-12 pb-6">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid sm:grid-cols-2 lg:grid-cols-4 gap-8 pb-8 border-b border-white/10">
+      <div>
+        <img src="assets/logo.jpg" alt="Al Barakah Agro Farm" class="h-14 bg-white p-1.5 rounded-xl mb-3" />
+        <p class="text-sm text-white/75">কৃষি ও প্রাণিসম্পদে সমন্বিত আধুনিক খামার। নিরাপদ, স্বাস্থ্যকর ও কেমিকেল মুক্ত পণ্যের বিশ্বস্ত ঠিকানা।</p>
+      </div>
+      <div>
+        <h4 class="font-bold text-white mb-3">গুরুত্বপূর্ণ লিংক</h4>
+        <ul class="space-y-2 text-sm">
+          <li><a href="#home" class="hover:text-brand-orange">হোম</a></li>
+          <li><a href="#categories" class="hover:text-brand-orange">ক্যাটাগরি</a></li>
+          <li><a href="#products" class="hover:text-brand-orange">পণ্যসমূহ</a></li>
+          <li><a href="#about" class="hover:text-brand-orange">আমাদের সম্পর্কে</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-bold text-white mb-3">যোগাযোগ</h4>
+        <ul class="space-y-2 text-sm">
+          <li>📞 01704-778571</li>
+          <li>✉️ albarakhagro@gmail.com</li>
+          <li>📍 কাজীপাড়া, ইসলামপুর, চাঁপাইনবাবগঞ্জ</li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-bold text-white mb-3">অর্ডার ও ডেলিভারি</h4>
+        <p class="text-sm text-white/75 mb-3">যেকোনো পণ্যের অর্ডার বা তথ্যের জন্য সরাসরি হোয়াটসঅ্যাপে মেসেজ করুন।</p>
+        <a href="https://wa.me/8801704778571" target="_blank" class="inline-block bg-brand-orange hover:bg-brand-orangeDark text-white px-5 py-2 rounded-full text-sm font-bold transition">হোয়াটসঅ্যাপে অর্ডার</a>
+      </div>
+    </div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-6 text-center text-xs text-white/60">
+      © 2026 Al Barakah Agro Farm (albarakahagro.online). সর্বস্বত্ব সংরক্ষিত।
+    </div>
+  </footer>
+
+  <!-- Slide-Over Cart Drawer -->
+  <div id="cartDrawer" class="fixed inset-0 z-50 hidden">
+    <div id="cartOverlay" class="absolute inset-0 bg-black/50 backdrop-blur-sm"></div>
+    <div class="absolute right-0 top-0 h-full w-full max-w-md bg-white shadow-2xl flex flex-col">
+      <div class="p-5 border-b border-gray-100 flex items-center justify-between bg-brand-green text-white">
+        <h3 class="font-bold text-lg">আপনার শপিং কার্ট</h3>
+        <button id="closeCart" class="text-white/80 hover:text-white text-xl">✕</button>
+      </div>
+      <div id="cartItems" class="flex-1 overflow-y-auto p-5 space-y-4">
+        <!-- Cart items injected by app.js -->
+      </div>
+      <div class="p-5 border-t border-gray-100 bg-gray-50 space-y-3">
+        <div class="flex justify-between font-bold text-lg text-gray-800">
+          <span>সর্বমোট:</span>
+          <span id="cartTotal" class="text-brand-green">৳ 0</span>
+        </div>
+        <button onclick="checkoutWhatsApp()" class="w-full bg-brand-orange hover:bg-brand-orangeDark text-white font-bold py-3 rounded-xl transition shadow-lg">
+          হোয়াটসঅ্যাপে অর্ডার কনফার্ম করুন
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
