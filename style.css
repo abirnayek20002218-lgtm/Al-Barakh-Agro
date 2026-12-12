@@ -80,5 +80,15 @@ nav .brand .official-logo{height:76px!important;width:auto!important;max-height:
 @media(min-width:900px){nav .brand{margin-left:160px!important}}
 .ticker,.ticker span,.ticker-track,.ticker-track span,.bar,.bar span{color:#ffffff!important}
 
-/* Softer Hero Overlay */
-.hero::after{background:linear-gradient(90deg,rgba(8,43,27,.45) 0%,rgba(8,43,27,.18) 45%,transparent 75%)!important}
+/* Remove Hero Gradient Completely + Crisp Text Shadow */
+.hero::after{display:none!important;background:none!important}
+.hero h1,.hero p,.hero .eyebrow{text-shadow:0 2px 14px rgba(0,0,0,.65)}
+
+/* Full-Width Dark Green Trust Strip (Agrowa Style) */
+.trust{background:#082D1B!important;color:#fff!important;border-radius:0!important;margin:0!important;padding:18px 24px!important;box-shadow:none!important;border-top:1px solid rgba(212,172,103,.25);border-bottom:1px solid rgba(212,172,103,.25)}
+.trust b{color:#fff!important;font-size:15px}
+.trust span{color:rgba(255,255,255,.78)!important}
+
+/* Circular + Add-to-Cart Button */
+.btn-circle-add{width:40px;height:40px;border-radius:999px;border:none;background:#14532D;color:#fff;font-size:20px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;transition:transform .25s ease,background .25s ease,box-shadow .25s ease;box-shadow:0 6px 16px rgba(20,83,45,.22)}
+.btn-circle-add:hover{background:#FF7918;transform:scale(1.08);box-shadow:0 10px 22px rgba(255,121,24,.30)}
