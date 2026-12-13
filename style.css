@@ -109,3 +109,13 @@ footer a.btn.orange:hover,.btn.orange:hover{color:#ffffff!important}
 
 /* Footer Logo White Pill Background for Contrast */
 footer .official-logo{background:#ffffff;padding:8px 14px;border-radius:14px;box-shadow:0 6px 18px rgba(0,0,0,.18)}
+
+/* Compact Standard Product Cards on Mobile */
+@media(max-width:640px){
+  .product .photo{height:120px!important;aspect-ratio:auto!important}
+  .product .info{padding:10px!important}
+  .product .info h3{font-size:13.5px!important;line-height:1.3!important;margin:2px 0 4px!important}
+  .product .info p{display:none!important}
+  .product .buy{margin-top:6px!important}
+  .btn-circle-add{width:32px!important;height:32px!important;font-size:17px!important}
+}
