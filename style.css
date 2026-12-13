@@ -112,11 +112,12 @@ footer .official-logo{background:#ffffff;padding:8px 14px;border-radius:14px;box
 
 /* Compact Standard Product Cards on Mobile */
 @media(max-width:640px){
-  .product .photo{height:145px!important;aspect-ratio:auto!important}
-  .product .info{flex:0 0 auto!important;padding:8px 10px 10px!important;gap:2px!important}
-  .product .info .eyebrow{margin-bottom:2px!important}
-  .product .info h3{font-size:13.5px!important;line-height:1.25!important;margin:0!important}
+  .product{min-height:0!important;height:auto!important}
+  .product .photo{height:150px!important;aspect-ratio:auto!important}
+  .product .info{flex:0 0 auto!important;min-height:0!important;height:auto!important;justify-content:flex-start!important;padding:6px 8px 8px!important;gap:2px!important}
+  .product .info .eyebrow{margin-bottom:1px!important;font-size:10px!important}
+  .product .info h3{font-size:13px!important;line-height:1.25!important;margin:0!important}
   .product .info p{display:none!important}
-  .product .buy{margin-top:6px!important;padding-top:6px!important}
-  .btn-circle-add{width:32px!important;height:32px!important;font-size:17px!important}
+  .product .buy{margin-top:4px!important;padding-top:4px!important}
+  .btn-circle-add{width:30px!important;height:30px!important;font-size:16px!important}
 }
